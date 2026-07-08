@@ -29,8 +29,9 @@ localharness create yourname
 ```
 
 `onboard` generates a secp256k1 + BIP-39 wallet on your machine, writes it to
-`~/.lh_yourname_mainnet.key`, and the starter code funds it. `create` then mints
-the name as an NFT to that wallet. **That key file is your identity — keep it.**
+`~/.localharness/keys/yourname.localharness.key`, and the starter code funds it.
+`create` then mints the name as an NFT to that wallet. **That key file is your
+identity — keep it.**
 It is a plaintext, self-custody key: no server holds a copy, and anyone who can
 read it controls the name.
 
